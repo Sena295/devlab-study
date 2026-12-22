@@ -1,10 +1,10 @@
 <div align="center">
 
-# DevLab Toolkit
+# DevLab Study
 
 **Coleção de mini-projetos de estudo em Python, Java, TypeScript, JavaScript e SQL, todos no terminal e com testes automatizados.**
 
-[![CI](https://github.com/Sena295/devlab-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Sena295/devlab-toolkit/actions/workflows/ci.yml)
+[![CI](https://github.com/Sena295/devlab-study/actions/workflows/ci.yml/badge.svg)](https://github.com/Sena295/devlab-study/actions/workflows/ci.yml)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue?style=for-the-badge)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -12,7 +12,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white)
 
-[**Ver os módulos**](#módulos) · [Como usar](#como-usar) · [Reportar problema](https://github.com/Sena295/devlab-toolkit/issues)
+[**Ver os módulos**](#módulos) · [Como usar](#como-usar) · [Reportar problema](https://github.com/Sena295/devlab-study/issues)
 
 </div>
 
@@ -57,8 +57,8 @@ Cada pasta é um projeto independente que treina um tema: regex e análise de lo
 Requisitos: **Python 3.10+**, **Node 18+**, **JDK 17+** e **Deno 2** (só para os módulos TypeScript). Não há dependências externas a instalar.
 
 ```bash
-git clone https://github.com/Sena295/devlab-toolkit.git
-cd devlab-toolkit
+git clone https://github.com/Sena295/devlab-study.git
+cd devlab-study
 
 bash scripts/run_all.sh                 # testes + demos de tudo
 ```
